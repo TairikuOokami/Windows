@@ -30,7 +30,7 @@ rem bcdedit /set flightsigning on
 rem bcdedit /set {bootmgr} flightsigning on
 
 rem https://www.microsoft.com/en-us/software-download/windowsinsiderpreviewiso
-rem https://www.deskmodder.de/blog/2026/11/14/windows-11-29708-iso-esd-deutsch-english/
+rem https://www.deskmodder.de/blog/2026/11/21/windows-11-29712-iso-esd-deutsch-english
 rem https://www.drivereasy.com/knowledge
 rem https://distrosea.com
 rem https://fast.com
@@ -297,6 +297,7 @@ rd "%AppData%\ArtifexMundi\SparkPromo" /s /q
 rd "%LocalAppData%\Microsoft\Internet Explorer" /s /q
 rd "%LocalAppData%\Microsoft\OneDrive\logs" /s /q
 rd "%LocalAppData%\Microsoft\Windows\AppCache" /s /q
+rd "%LocalAppData%\Microsoft\Windows\Copilot" /s /q
 rd "%LocalAppData%\Microsoft\Windows\History" /s /q
 rd "%LocalAppData%\Microsoft\Windows\IECompatCache" /s /q
 rd "%LocalAppData%\Microsoft\Windows\IECompatUaCache" /s /q
@@ -562,12 +563,12 @@ rem reg delete "HKLM\SYSTEM\CurrentControlSet\Services\SharedAccess\Defaults\Fir
 rem reg delete "HKLM\SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\FirewallRules" /f
 rem reg delete "HKLM\SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\RestrictedInterfaces" /f
 rem reg delete "HKLM\SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\RestrictedServices" /f
-
+45.90.28.16
 rem Windows Firewall Block Rules (TCP43-IPInfo/UDP123-TimeSync/TCPUDP443-QUIC/TCP587-SMTP/TCP993-IMAP)
 rem https://www.bleepingcomputer.com/news/security/new-windows-pingback-malware-uses-icmp-for-covert-communication
 netsh advfirewall firewall add rule name="TCP Block" dir=out action=block protocol=TCP remoteport=1-42,44-79,81-442,444-586,588-852,854-992,994-1024,1025-3073,3075-5227,5229-27014,27051-65535
 netsh advfirewall firewall add rule name="UDP Block" dir=out action=block protocol=UDP remoteport=1-52,54-122,124-442,444-1024
-netsh advfirewall firewall add rule name="TCP DoT Block" dir=out action=block protocol=TCP remoteport=853 remoteip=0.0.0.0-45.90.28.98,45.90.28.100-45.90.30.98,45.90.30.100-94.140.14.13,94.140.14.15-94.140.15.14,94.140.15.16-255.255.255.255
+netsh advfirewall firewall add rule name="TCP DoT Block" dir=out action=block protocol=TCP remoteport=853 remoteip=0.0.0.0-45.90.28.15,45.90.28.17-45.90.30.15,45.90.30.17-94.140.14.13,94.140.14.15-94.140.15.14,94.140.15.16-255.255.255.255
 netsh advfirewall firewall add rule name="Brave TCP Block" dir=out action=block protocol=TCP remoteport=1-442,444-5227,5229-65535 program="%LocalAppData%\BraveSoftware\Brave-Browser\Application\brave.exe"
 netsh advfirewall firewall add rule name="Brave UDP Block" dir=out action=block protocol=UDP program="%LocalAppData%\BraveSoftware\Brave-Browser\Application\brave.exe"
 netsh advfirewall firewall add rule name="Chromium TCP Block" dir=out action=block protocol=TCP remoteport=1-442,444-65535 program="%LocalAppData%\Chromium\Application\chrome.exe"
@@ -1235,6 +1236,9 @@ reg add "HKLM\Software\Policies\Microsoft\Edge" /v "AudioSandboxEnabled" /t REG_
 
 rem 1 - Blocks external extensions from being installed
 reg add "HKLM\Software\Policies\Microsoft\Edge" /v "BlockExternalExtensions" /t REG_DWORD /d "1" /f
+
+rem 1 - Enable Import Edge Browsing Data in Copilot
+reg add "HKLM\Software\Policies\Microsoft\Edge" /v "BrowserDataImportEnabled" /t REG_DWORD /d "0" /f
 
 rem 1 - Allow pages to use the built-in AI APIs
 reg add "HKLM\Software\Policies\Microsoft\Edge" /v "BuiltInAIAPIsEnabled" /t REG_DWORD /d "0" /f
