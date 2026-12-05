@@ -46,6 +46,7 @@ C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe  "Get-AppxPackage -All
 pause
 
 winget uninstall "Copilot"
+winget uninstall "Microsoft.Copilot"
 winget uninstall "Microsoft Edge Game Assist"
 winget uninstall "Widgets Platform Runtime"
 
