@@ -66,13 +66,11 @@ rem https://github.com/dreammjow/ChromiumHardening/blob/main/flags/chrome-comman
 rem https://get.webgl.org / https://www.cloudflare.com/ssl/encrypted-sni / https://pq.cloudflareresearch.com
 rem "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --enable-features="EnableCsrssLockdown,EncryptedClientHello,IsolatePrerenders,IsolateSandboxedIframes,-api-for-phi-miniRendererAppContainer,WinSboxDisableExtensionPoint" --disable-webgl --no-pings
 
-rem Disabled (+Copilot)
+rem Disabled (+AI/+API/+Copilot)
 rem edge://flags/#allow-all-sites-to-initiate-mirroring
 rem edge://flags/#edge-ai-search
-rem edge://flags/#edge-copilot-mode
+rem edge://flags/#edge-install-platform-experiences-helper
 rem edge://flags/#edge-llm-on-device-model-performance-param
-rem edge://flags/#edge-omnibox-commercial-copilot-chat
-rem edge://flags/#edge-omnibox-consumer-copilot-chat
 rem edge://flags/#edge-omnibox-ui-hide-steady-state-url-scheme
 rem edge://flags/#edge-omnibox-ui-hide-steady-state-url-trivial-subdomains
 rem edge://flags/#edge-optin-experimentation
