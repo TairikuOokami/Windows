@@ -142,22 +142,16 @@ rem =============================== Software recommendations ===================
 
 
 rem AntiVirus software (Avoid junk like Avast/AVG, Avira, Bitdefender, Tencent)
-rem 360 Total Security (CN) - https://www.360totalsecurity.com - https://ibb.co/Rp7CRvTh
-rem Microsoft Defender (US) - https://www.cyberlock.global/DefenderUI.aspx - https://ibb.co/23Xs6Cjb
-rem Panda (ES) - https://www.pandasecurity.com/en/homeusers/free-antivirus - https://ibb.co/RpnWpXHJ
+rem 360 Total Security (CN) - https://www.360totalsecurity.com - https://ibb.co/LzSfVYmD
+rem Microsoft Defender (US) - https://www.cyberlock.global/DefenderUI.aspx - https://ibb.co/M553C6Rm
+rem Panda (ES) - https://www.pandasecurity.com/en/homeusers/free-antivirus - https://ibb.co/JwLKfX6L
+rem No Browser Extensions Recommended! I block them via DNS - *.msedgeextensions.sf.tlu.dl.delivery.mp.microsoft.com
 
 rem AntiVirus software - additional protection (can be run alongside of realtime AV)
+rem 360 Vulnerability Immunity Tool - https://www.360totalsecurity.com/en/sysvulterminator
 rem AppCheck (KR) - https://www.checkmal.com/product/appcheck
 rem Hard Configurator - https://github.com/AndyFul/Hard_Configurator
 rem KeyScrambler (US) - https://www.qfxsoftware.com
-
-rem Browser Extensions useful against (99% malware comes via an email or a browser)
-rem Cookie Warnings (Chrome/Edge/Firefox) - https://www.i-dont-care-about-cookies.eu
-rem Filter Lists - https://filterlists.com
-rem Malware (Chrome/Edge) - https://github.com/Foulest/Osprey
-rem Malware (Chrome/Firefox) - https://www.bitdefender.com/solutions/trafficlight.html
-rem Malware (Chrome/Edge/Firefox) - https://microsoftedge.microsoft.com/addons/detail/emsisoft-browser-security/jlpdpddffjddlfdbllimedpemaodbjgn
-rem Phishing (Chrome/Edge/Firefox/Opera) - https://www.netcraft.com/apps/browser
 
 rem Cleanup software
 rem Driver Store Explorer (RAPR) - https://github.com/lostindark/DriverStoreExplorer/releases
@@ -1783,15 +1777,6 @@ rem ................................ System and performance ....................
 
 rem 1 - Continue running background apps when Microsoft Edge is closed
 reg add "HKLM\Software\Policies\Microsoft\Edge" /v "BackgroundModeEnabled" /t REG_DWORD /d "0" /f
-
-rem Energy Saver / 0 - AlwaysActive / 1 - NeverActive / 2 - ActiveWhenUnplugged / 3 - ActiveWhenUnpluggedBatteryLow / 4 - BalancedSavings / 5 - MaximumSavings
-reg add "HKLM\Software\Policies\Microsoft\Edge" /v "EfficiencyMode" /t REG_DWORD /d "1" /f
-
-rem Efficiency Mode / 1 - Enables efficiency mode
-reg add "HKLM\Software\Policies\Microsoft\Edge" /v "EfficiencyModeEnabled" /t REG_DWORD /d "0" /f
-
-rem 1 - Enable efficiency mode when the device is connected to a power source
-reg add "HKLM\Software\Policies\Microsoft\Edge" /v "EfficiencyModeOnPowerEnabled" /t REG_DWORD /d "0" /f
 
 rem 1 - Use hardware acceleration when available
 reg add "HKLM\Software\Policies\Microsoft\Edge" /v "HardwareAccelerationModeEnabled" /t REG_DWORD /d "0" /f
