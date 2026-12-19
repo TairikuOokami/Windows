@@ -39,6 +39,8 @@ rem Ex-Google Maps PM Open Sources God’s Eye View - https://www.youtube.com/@b
 rem Windows GDID / https://github.com/SmtimesIWndr/gdid-reversal / https://youtu.be/AkvetmzCh_M
 rem PhotoDNA by MS (any cloud service or social media) - https://youtu.be/kBkHLYaEkCI
 rem STTW - AI Can See Without Cameras. https://youtu.be/olaQ3-m271M
+rem LibreOffice is no longer FREE https://twitter.com/user/status/2133999863025094870
+rem https://blog.cloudflare.com/1111-withdrawal-from-belgium
 rem https://cyberinsider.com/quad9-to-leave-france
 rem https://expertinsights.com/identity-and-access-management/mfa-bypass-attacks-how-do-they-work-and-how-can-you-avoid-them
 rem https://www.businessinsider.com/programmatic-ads-overtake-email-top-malware-vector-the-media-trust-2026-3
@@ -221,7 +223,7 @@ rem Monitor Test / https://www.testufo.com
 rem Network Optimization / TCP Optimizer - https://www.speedguide.net/downloads.php
 rem Network Settings Manager / NetSetMan - https://www.netsetman.com/en/freeware
 rem Notepad / Notepad3 - https://www.rizonesoft.com/downloads/notepad3
-rem Office Suite / LibreOffice - https://www.libreoffice.org
+rem Office Suite / OnlyOffice - https://www.onlyoffice.com
 rem Partition Manager / Macrorit Partition Expert - https://macrorit.com/partition-magic-manager/free-edition.html
 rem Password Generator / Strong Password Generator - https://apps.microsoft.com/store/detail/strong-password-generator/9NNKGKL4V8HV?hl=en-us&gl=us
 rem Password Manager (Offline) / KeePass Professional Edition - https://keepass.info/download.html
