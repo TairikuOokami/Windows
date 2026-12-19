@@ -203,7 +203,7 @@ winget uninstall "Microsoft Edge Game Assist"
 winget uninstall "Microsoft.Teams"
 winget uninstall "Outlook for Windows"
 
-rem Uninstall Copilot/Remote Desktop Connection and check for new bloatware
+rem Uninstall Copilot/Photos/Remote Desktop Connection and check for new bloatware
 start ms-settings:installed-apps
 
 pause
@@ -324,8 +324,6 @@ winget install Microsoft.OneDrive --accept-package-agreements --accept-source-ag
 winget install MPC-BE.MPC-BE --accept-package-agreements --accept-source-agreements
 winget install Proton.ProtonPass --accept-package-agreements --accept-source-agreements
 winget install Rizonesoft.Notepad3 --accept-package-agreements --accept-source-agreements
-winget install SumatraPDF.SumatraPDF --accept-package-agreements --accept-source-agreements
-winget install TheDocumentFoundation.LibreOffice --accept-package-agreements --accept-source-agreements
 winget install WinsiderSS.SystemInformer.Canary --accept-package-agreements --accept-source-agreements
 winget install XnSoft.XnView.Classic --accept-package-agreements --accept-source-agreements
 
@@ -344,7 +342,7 @@ start "" /wait "D:\OneDrive\Setup\AESeriesDriverInstaller_W10.exe"
 
 pause
 
-rem Install HEVC
+rem Install HEVC, OnlyOffice
 start "" /wait "https://apps.microsoft.com/detail/9nmzlz57r3t7?hl=en-US&gl=SK"
 
 pause
